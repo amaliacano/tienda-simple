@@ -6,8 +6,7 @@ const productos = ref([]);
 const cargando = ref(true);
 const error = ref(null);
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api/productos';
-
+const API_URL = 'https://tienda-simple-tpbi.onrender.com/api/productos';
 onMounted(async () => {
   try {
     const respuesta = await fetch(API_URL);
