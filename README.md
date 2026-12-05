@@ -1,38 +1,12 @@
-# TIENDA-SIMPLE
+# Tienda Simple - TP2
 
-This template should help get you started developing with Vue 3 in Vite.
+- **Frontend (Vercel):** https://tienda-simple-eta.vercel.app/
+- **Endpoint del backend (Render):** https://tienda-simple-tpbi.onrender.com/api/productos
+- **Repositorio (GitHub):** https://github.com/amaliacano/tienda-simple.git
+- **Tablero Kanban (Trello):** https://trello.com/invite/b/6b131bf364417b80a7316d23/ATTI7d6a1fd498d429f96cffea30976965f519CA5F7E/tiendasimple-tecnologias-web
 
-## Recommended IDE Setup
+## Ejecución local
+En cada carpeta correspondiente (frontend y backend):
+- `npm install`
+- `npm run dev` (o el comando correspondiente del backend / Docker)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
