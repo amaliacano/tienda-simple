@@ -3,7 +3,6 @@ import { useRoute } from 'vue-router';
 import { productos } from '../data/productos.js';
 
 const route = useRoute();
-// Buscamos el producto que coincida con el ID que viene en la URL
 const producto = productos.find(p => p.id === parseInt(route.params.id));
 </script>
 
